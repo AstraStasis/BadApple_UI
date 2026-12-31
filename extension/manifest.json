@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Bad Apple Everywhere",
+  "version": "1.0",
+  "description": "The page you're on takes itself apart and performs Bad Apple.",
+  "permissions": ["activeTab", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Play Bad Apple with this page" },
+  "commands": { "_execute_action": { "suggested_key": { "default": "Ctrl+Shift+9" } } },
+  "web_accessible_resources": [
+    { "resources": ["frames.bin", "bad_apple.mp3"], "matches": ["<all_urls>"], "use_dynamic_url": true }
+  ]
+}

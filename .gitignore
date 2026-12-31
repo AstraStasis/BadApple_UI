@@ -1,0 +1,11 @@
+# videos of your own screen, never to be shared by accident
+recordings/
+
+# made by the program
+cache/
+__pycache__/
+extension/frames.bin
+
+# belong to their makers
+*.mp3
+*.mp4

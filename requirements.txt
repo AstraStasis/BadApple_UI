@@ -1,0 +1,7 @@
+av
+numpy
+opencv-python
+pillow
+pygame-ce
+pywin32
+scipy
